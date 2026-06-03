@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.14)
 project(libevdev-for-android LANGUAGES C)
 
 set(LIBEVDEV_PATH ${CMAKE_CURRENT_SOURCE_DIR}/libevdev)
-set(LIBEVDEV_AUTOGEN_DIR ${CMAKE_CURRENT_BINARY_DIR}/autogen_for_libevdev)
+set(LIBEVDEV_AUTOGEN_DIR ${CMAKE_CURRENT_BINARY_DIR})
 
 find_package(Python3 REQUIRED COMPONENTS Interpreter)
 
